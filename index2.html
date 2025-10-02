@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ประวัติส่วนตัว</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif;}
+body{background:linear-gradient(135deg,#a1c4fd,#c2e9fb);color:#333;overflow-x:hidden;}
+
+/* Container */
+.container{
+    max-width:900px;
+    margin:50px auto;
+    padding:30px;
+    background:rgba(255,255,255,0.95);
+    border-radius:25px;
+    box-shadow:0 30px 80px rgba(0,0,0,0.3);
+    overflow-y:auto;
+    max-height:80vh;
+    position:relative;
+}
+
+/* Profile picture */
+.profile-pic{
+    width:150px;
+    height:150px;
+    border-radius:50%;
+    object-fit:cover;
+    margin-bottom:20px;
+    border:5px solid #fff;
+    box-shadow:0 10px 25px rgba(0,0,0,0.25);
+}
+
+/* Name */
+.name{
+    font-size:2em;
+    font-weight:700;
+    margin-bottom:10px;
+    text-align:center;
+}
+
+/* Section headers */
+.section-title{
+    font-size:1.3em;
+    font-weight:600;
+    margin-top:20px;
+    margin-bottom:10px;
+    border-bottom:2px solid #66a6ff;
+    display:inline-block;
+    padding-bottom:3px;
+}
+
+/* Paragraphs */
+p{line-height:1.6;margin-bottom:12px;}
+
+/* Back Button (ใหญ่ด้านล่าง) */
+#backBtnMain{
+    display:block;
+    margin:30px auto;
+    padding:15px 50px;
+    background:linear-gradient(135deg,#667eea,#764ba2);
+    color:#fff;
+    font-size:1.1em;
+    border:none;
+    border-radius:30px;
+    cursor:pointer;
+    transition:all 0.3s;
+}
+#backBtnMain:hover{
+    transform:scale(1.1);
+    background:linear-gradient(135deg,#43cea2,#185a9d);
+    box-shadow:0 12px 35px rgba(0,0,0,0.4);
+}
+
+/* Scrollbar style */
+.container::-webkit-scrollbar{width:10px;}
+.container::-webkit-scrollbar-track{background:rgba(0,0,0,0.05);border-radius:10px;}
+.container::-webkit-scrollbar-thumb{background:rgba(0,0,0,0.2);border-radius:10px;}
+
+/* Circle Buttons Top Right */
+.circle-buttons{
+    position:fixed;
+    top:20px;
+    right:20px;
+    display:flex;
+    gap:15px;
+    z-index:1000;
+}
+.circle-buttons button{
+    width:60px;
+    height:60px;
+    border-radius:50%;
+    border:none;
+    cursor:pointer;
+    font-size:24px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    transition:all 0.3s ease;
+    box-shadow:0 4px 6px rgba(0,0,0,0.2);
+    padding:0;
+    line-height:1;
+    color:#fff;
+}
+#backBtnTop{background-color:#f44336;} /* สีแดง */
+#nextBtnTop{background-color:#4CAF50;} /* สีเขียว */
+.circle-buttons button:hover{
+    transform:scale(1.1);
+    box-shadow:0 6px 12px rgba(0,0,0,0.3);
+}
+</style>
+</head>
+<body>
+
+<!-- ปุ่มวงกลมมุมบนขวา -->
+<div class="circle-buttons">
+    <button id="backBtnTop">◀</button>
+    <button id="nextBtnTop">▶</button>
+</div>
+
+<div class="container">
+    <img class="profile-pic" src="file:///C:/Users/Acer/OneDrive/Documents/S__15974410.jpg" alt="Profile Picture">
+    <h1 class="name">Phanuwit Tidsook</h1> 
+    
+    <h2 class="section-title">ข้อมูลส่วนตัว</h2>
+    <p>อายุ: 18 ปี</p>
+    <p>สัญชาติ: ไทย </p>
+    <p>โรงเรียน: เทพนุสรณ์</p>
+    <p>ความสนใจ: เทคโนโลยี, การเขียนโปรแกรม, การออกแบบ UI/UX, การสร้างเกม</p>
+
+    <h2 class="section-title">การศึกษา</h2>
+    <p>กำลังศึกษาอยู่ มัธยมศึกษาปีที่ 6 โรงเรียนเทพนุสรณ์</p>
+    <p>ผลการเรียน4เทอมเฉลี่ย: 3.38</p>
+    <p>วิชาที่ชอบ:เทคโนโลยี, ศิลปะ,</p>
+
+    <h2 class="section-title">ทักษะ</h2>
+    <p>- การเขียนโค้ด: Python, HTML, CSS,</p>
+    <p>- การออกแบบ UI/UX: Figma, Canva</p>
+    <p>- การสร้างเกม: Unity (พื้นฐาน)</p>
+
+    <h2 class="section-title">ผลงานและกิจกรรม</h2>
+    <p>- เคยทำโปรเจกต์เว็บไซต์ส่วนตัว</p>
+    <p>- เคยสร้างเกมเล่นเองแบบเบสิคๆ</p>
+    <p>- เว็บส่วนตัวของตนเอง</p>
+
+    <h2 class="section-title">งานอดิเรก</h2>
+    <p>- เล่นเกม</p>
+    <p>- ฟังเพลง ชอบ Joji, SZA, Justin Bieber</p>
+    <p>- ดูธรรมชาติและฝนตกกลางคืนเพื่อผ่อนคลาย</p>
+    <p>- ออกกำลังกาย</p>
+
+    <h2 class="section-title">เป้าหมาย</h2>
+    <p>- อยากสร้างเว็บไซต์และแอปที่สวยและใช้งานง่าย</p>
+    <p>- อยากเรียนต่อด้านเทคโนโลยีสารสนเทศและพัฒนาเกม</p>
+
+</div>
+
+<script>
+// ปุ่มมุมบนขวา
+document.getElementById('backBtnTop').addEventListener('click',()=>{
+    window.location.href = "index.html"; // กลับหน้าแรก
+});
+
+document.getElementById('nextBtnTop').addEventListener('click',()=>{
+    window.location.href = "Portfolio.html";
+});
+
+
+// ปุ่มกลับใหญ่ด้านล่าง
+const backBtnMain = document.getElementById('backBtnMain');
+backBtnMain.addEventListener('click',()=>{
+    const container = document.querySelector('.container');
+    container.style.transform='scale(0.7) translateY(-50px)';
+    container.style.opacity='0';
+    container.style.transition='all 0.5s ease';
+    setTimeout(()=>{
+        window.location.href="index.html"; // กลับหน้าแรก
+    },500);
+});
+</script>
+
+
+
+</body>
+</html>

@@ -1,0 +1,31 @@
+.button-combined {
+  display: flex;
+  width: fit-content; /* ขนาดพอดีกับปุ่ม */
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+.button-combined button {
+  padding: 10px 20px;
+  height: 50px;
+  border: none;
+  cursor: pointer;
+  font-size: 16px;
+  color: white;
+  transition: all 0.3s ease;
+}
+
+#backBtn {
+  background-color: #f44336; /* สีแดง */
+  border-top-left-radius: 25px;
+  border-bottom-left-radius: 25px;
+}
+
+#nextBtn {
+  background-color: #4CAF50; /* สีเขียว */
+  border-top-right-radius: 25px;
+  border-bottom-right-radius: 25px;
+}
+
+.button-combined button:hover {
+  transform: translateY(-2px);
+}

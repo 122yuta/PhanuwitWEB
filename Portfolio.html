@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portfolio</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif;}
+body{background:linear-gradient(135deg,#fdfbfb,#ebedee);color:#333;overflow-x:hidden;}
+
+/* Container */
+.container{
+    max-width:900px;
+    margin:50px auto;
+    padding:30px;
+    background:rgba(255,255,255,0.95);
+    border-radius:25px;
+    box-shadow:0 30px 80px rgba(0,0,0,0.3);
+    overflow-y:auto;
+    max-height:80vh;
+    position:relative;
+}
+
+/* Section headers */
+.section-title{
+    font-size:1.3em;
+    font-weight:600;
+    margin-top:20px;
+    margin-bottom:10px;
+    border-bottom:2px solid #66a6ff;
+    display:inline-block;
+    padding-bottom:3px;
+}
+
+/* Paragraphs */
+p{line-height:1.6;margin-bottom:12px;}
+
+/* Circle Buttons Top Right */
+.circle-buttons{
+    position:fixed;
+    top:20px;
+    right:20px;
+    display:flex;
+    gap:15px;
+    z-index:1000;
+}
+.circle-buttons button{
+    width:60px;
+    height:60px;
+    border-radius:50%;
+    border:none;
+    cursor:pointer;
+    font-size:24px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    transition:all 0.3s ease;
+    box-shadow:0 4px 6px rgba(0,0,0,0.2);
+    padding:0;
+    line-height:1;
+    color:#fff;
+}
+#backBtnTop{background-color:#f44336;} /* สีแดง */
+#nextBtnTop{background-color:#4CAF50;} /* สีเขียว */
+.circle-buttons button:hover{
+    transform:scale(1.1);
+    box-shadow:0 6px 12px rgba(0,0,0,0.3);
+}
+
+/* Portfolio items */
+.portfolio-item{
+    background:#f0f0f0;
+    padding:15px;
+    margin-bottom:15px;
+    border-radius:15px;
+    box-shadow:0 4px 10px rgba(0,0,0,0.1);
+}
+</style>
+</head>
+<body>
+
+<!-- ปุ่มวงกลมมุมบนขวา -->
+<div class="circle-buttons">
+    <button id="backBtnTop">◀</button>
+    <button id="nextBtnTop">▶</button>
+</div>
+
+<div class="container">
+    <h1 class="name">ผลงานต่างๆ</h1> 
+    
+    <h2 class="section-title">การออกแบบต่างๆ</h2>
+<div class="portfolio-item">
+    <!-- ตัวอย่างรูปงานออกแบบ -->
+      <p>ตัวอย่างงานออกแบบ 1</p>
+    <a href="images/design1.jpg" target="_blank">
+        <img src="file:///C:/Users/Acer/Downloads/download.jpg" alt="Design 1" style="width:100%;border-radius:15px;box-shadow:0 4px 10px rgba(0,0,0,0.1);">
+    </a>
+    <p>การออกแบบห้องครัวสไตล์โมเดิร์นที่เน้นการใช้พื้นที่อย่างคุ้มค่า จัดวางตู้และเฟอร์นิเจอร์ให้ใช้งานได้จริง พร้อมโทนสีเรียบง่าย ให้บรรยากาศอบอุ่น เหมาะสำหรับครอบครัวและการใช้ชีวิตประจำวัน</p>
+</div>
+
+<div class="portfolio-item">
+    <p>ตัวอย่างงานออกแบบ 2</p>
+    <a href="images/design2.jpg" target="_blank">
+        <img src="file:///C:/Users/Acer/OneDrive/Desktop/Screenshot%202025-10-02%20174853.png" alt="Design 2" style="width:100%;border-radius:15px;box-shadow:0 4px 10px rgba(0,0,0,0.1);">
+    </a>
+    <p>โมเดลตัวการ์ตูนสัตว์เลี้ยงในจินตนาการ ผสมผสานความน่ารักและลึกลับ ใช้โทนสีดำ-ขาวตัดกับดวงตาสีแดงเพื่อสร้างเอกลักษณ์ที่ดึงดูดสายตา เหมาะสำหรับต่อยอดเป็นคาแรกเตอร์ในเกมหรือแอนิเมชัน</p>
+</div>
+
+
+    <h2 class="section-title">certificate</h2>
+    <div class="portfolio-item">
+    
+    </div>
+</div>
+
+<script>
+// ปุ่มมุมบนขวา
+document.getElementById('backBtnTop').addEventListener('click',()=>{
+    window.location.href = "index2.html"; // กลับไปหน้า 2
+});
+
+document.getElementById('nextBtnTop').addEventListener('click',()=>{
+    alert("คุณอยู่หน้าสุดท้ายแล้ว"); // หรือเปลี่ยนเป็น next.html ถ้ามีหน้าต่อไป
+});
+</script>
+
+</body>
+</html>
